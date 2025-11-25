@@ -203,7 +203,7 @@ const ContactForm = () => {
                 </div>
                 <div>
                   <h3 className="font-medium text-gray-900">Need Help? Visit FAQs</h3>
-                  <p className="text-sm text-gray-600">Find answers to common questions</p>
+                  <p className="text-sm text-gray-600">Find answers  common questions</p>
                 </div>
               </li>
             </ul>
