@@ -267,7 +267,7 @@ export default function PlatformForEveryone() {
                 key={r}
                 onClick={() => setActive(r)}
                 className={[
-                  "relative z-10 w-1/4 rounded-full px-4 py-2 text-xs font-semibold transition-colors",
+                  "relative z-10 w-1/4 rounded-full px-5 py-2 text-xs font-semibold transition-colors",
                   active === r ? "text-green-900" : "text-emerald-700 hover:text-emerald-900",
                 ].join(" ")}
                 aria-pressed={active === r}
